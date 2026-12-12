@@ -11,6 +11,23 @@
       try { var t = localStorage.getItem("pkl-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     })();
   </script>
+  <meta name="pkl-build" content="f12de03e47fc">
+  <script>
+    /* Browsers may keep an old copy of this page for ~10 minutes (GitHub Pages cache).
+       Ask for the current build id; if this copy is older, refresh it once. */
+    (function () {
+      if (!window.fetch || location.protocol === "file:") return;
+      var mine = "f12de03e47fc";
+      fetch("build.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; })
+        .then(function (live) {
+          live = (live || "").trim();
+          if (!live || live === mine) return;
+          var key = "pkl-refreshed-" + live + "-" + location.pathname;
+          try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { return; }
+          fetch(location.href, { cache: "reload" }).then(function () { location.reload(); });
+        }).catch(function () {});
+    })();
+  </script>
   <link rel="stylesheet" href="assets/style.css?v=7328021706">
 </head>
 <body>
