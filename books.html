@@ -11,13 +11,13 @@
       try { var t = localStorage.getItem("pkl-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     })();
   </script>
-  <meta name="pkl-build" content="f12de03e47fc">
+  <meta name="pkl-build" content="19535b432916">
   <script>
     /* Browsers may keep an old copy of this page for ~10 minutes (GitHub Pages cache).
        Ask for the current build id; if this copy is older, refresh it once. */
     (function () {
       if (!window.fetch || location.protocol === "file:") return;
-      var mine = "f12de03e47fc";
+      var mine = "19535b432916";
       fetch("build.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; })
         .then(function (live) {
           live = (live || "").trim();
@@ -58,6 +58,15 @@
   <input type="search" id="book-filter" placeholder="Filter by title, author or category…">
 </label>
 <div class="grid" id="book-grid">
+  <div class="filter-item" data-filter="china keeps disappointing even the pessimists ruchir sharma economics china investing">
+    <a class="card book-card" href="book-china-keeps-disappointing.html">
+  <span class="eyebrow">Economics · article</span>
+  <h3>China keeps disappointing even the pessimists</h3>
+  <p class="muted">Ruchir Sharma</p>
+  <p class="meta">3 notes</p>
+</a>
+
+  </div>
   <div class="filter-item" data-filter="the human-agent orchestrator pascal bornet nima schei management ai leadership agents">
     <a class="card book-card" href="book-human-agent-orchestrator.html">
   <span class="eyebrow">Management</span>
@@ -71,7 +80,7 @@
 <p class="empty" id="book-empty" hidden>Nothing matches.</p>
   </main>
   <footer class="footer container">
-    <p>Updated 2026-12-12</p>
+    <p>Updated 2026-12-22</p>
   </footer>
   <script src="assets/app.js?v=ba1300a2b6"></script>
 </body>
