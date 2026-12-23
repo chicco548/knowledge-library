@@ -117,8 +117,7 @@ h3 { font-size: 1.1rem; margin: .25rem 0; }
   .topbar-inner { flex-wrap: wrap; }
 }
 
-/* ---------- home ---------- */
-.hero { padding: 1rem 0 .5rem; }
+/* ---------- search and filter fields ---------- */
 .search-form { display: flex; gap: 8px; margin: 1.25rem 0; max-width: 36rem; }
 .search-form input, .filter input {
   flex: 1; min-width: 0; font: inherit; font-size: 16px; /* 16px avoids iOS zoom */
