@@ -11,13 +11,13 @@
       try { var t = localStorage.getItem("pkl-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     })();
   </script>
-  <meta name="pkl-build" content="95a0b01fc9cc">
+  <meta name="pkl-build" content="2d3e32d475ac">
   <script>
     /* Browsers may keep an old copy of this page for ~10 minutes (GitHub Pages cache).
        Ask for the current build id; if this copy is older, refresh it once. */
     (function () {
       if (!window.fetch || location.protocol === "file:") return;
-      var mine = "95a0b01fc9cc";
+      var mine = "2d3e32d475ac";
       fetch("build.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; })
         .then(function (live) {
           live = (live || "").trim();
@@ -28,7 +28,7 @@
         }).catch(function () {});
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=7328021706">
+  <link rel="stylesheet" href="assets/style.css?v=9b6fcde77f">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +52,8 @@
     </div>
   </header>
   <main id="main" class="container">
-<article class="reading">
+<article class="reading with-toc">
+  <div class="reading-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="books.html">Library</a> / <a href="categories.html#economics">Economics</a></nav>
   <header class="book-head">
     <h1>Why Nations Fail</h1>
@@ -62,12 +63,16 @@
       <div><dt>Type</dt><dd>book</dd></div>
     </dl>
 <ul class="chips"><li><span class="chip chip-plain">#institutions</span></li><li><span class="chip chip-plain">#history</span></li></ul>  </header>
+  </div>
 
-  <nav class="toc" aria-label="Notes in this book">
-    <h2>Notes</h2>
+  <nav class="toc" aria-label="Notes in this source">
+    <details open>
+    <summary>Notes</summary>
     <ol><li><a href="#preface">Preface</a> <span class="muted"></span></li><li><a href="#theories-that-dont-work">Theories That Don’t Work</a> <span class="muted"></span></li><li><a href="#us-and-mexico-so-close-and-yet-so-different">US and Mexico - So Close and Yet So Different</a> <span class="muted"></span></li><li><a href="#the-making-of-prosperity-and-poverty">The Making of Prosperity and Poverty</a> <span class="muted"></span></li><li><a href="#venice-rome-drifting-apart">Venice &amp; Rome: Drifting Apart</a> <span class="muted"></span></li><li><a href="#colonialism-reversing-development">Colonialism: Reversing Development</a> <span class="muted"></span></li><li><a href="#the-diffusion-of-inclusive-institution">The Diffusion of Inclusive Institution</a> <span class="muted"></span></li><li><a href="#the-virtuous-and-vicious-circle">The Virtuous and Vicious Circle</a> <span class="muted"></span></li><li><a href="#soviet-union">Soviet Union</a> <span class="muted"></span></li><li><a href="#china">China</a> <span class="muted"></span></li><li><a href="#you-cant-engineer-prosperity">You can’t engineer prosperity</a> <span class="muted"></span></li></ol>
+    </details>
   </nav>
 
+  <div class="reading-body">
   <section class="note" id="preface">
     <h2><a class="anchor" href="#preface">Preface</a></h2>
     <div class="summary my-notes-main"><p>What are the constraints that keep Egyptians from becoming more prosperous? Most academics and commentators emphasize completely different factors:</p>
@@ -283,11 +288,12 @@
 </ul></div>
     
   </section>
+  </div>
 </article>
   </main>
   <footer class="footer container">
     <p>Updated 2026-12-23</p>
   </footer>
-  <script src="assets/app.js?v=ba1300a2b6"></script>
+  <script src="assets/app.js?v=87e1f6c949"></script>
 </body>
 </html>

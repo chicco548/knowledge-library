@@ -168,10 +168,47 @@ h3 { font-size: 1.1rem; margin: .25rem 0; }
 .meta-grid dd { margin: 0; }
 .description { font-size: .95rem; background: var(--surface-2); border-radius: var(--radius); padding: 12px 14px; }
 
-.toc { border: 1px solid var(--border); border-radius: var(--radius); padding: 4px 16px 8px; margin: 1.5rem 0; background: var(--surface); }
-.toc h2 { font-size: 1rem; margin: .75rem 0 .25rem; }
-.toc ol { margin: 0; padding-left: 1.25rem; }
-.toc li { margin: .3rem 0; }
+/* Notes menu. Narrow screens: a sticky "Notes" bar that opens the list over the text. */
+.toc {
+  position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 5;
+  margin: 1.5rem 0; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface);
+}
+.toc summary { padding: 10px 16px; font-weight: 700; cursor: pointer; }
+.toc ol {
+  position: absolute; top: 100%; left: -1px; right: -1px; margin: 4px 0 0;
+  max-height: 60vh; overflow-y: auto; overscroll-behavior: contain;
+  padding: 8px 12px 8px 2.5rem; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+.toc li { margin: 2px 0; }
+.toc li::marker { color: var(--muted); }
+.toc a { display: block; padding: 7px 8px; border-radius: 8px; text-decoration: none; line-height: 1.35; }
+.toc a:hover { background: var(--surface-2); }
+.toc a[aria-current] { background: var(--accent-soft); font-weight: 600; }
+.toc .muted { font-size: .8rem; padding-left: 8px; }
+.toc .muted:empty { display: none; }
+html:has(.toc) { scroll-padding-top: 8rem; }
+
+/* Wide screens: notes menu on the left, text on the right. */
+@media (min-width: 900px) {
+  html:has(.toc) { scroll-padding-top: 4.5rem; }
+  .with-toc {
+    max-width: none; display: grid; column-gap: 2.5rem;
+    grid-template-columns: 17rem minmax(0, var(--measure)); grid-template-rows: auto 1fr;
+  }
+  .with-toc .reading-head, .with-toc .reading-body { grid-column: 2; }
+  .with-toc .reading-body { margin-top: 1.5rem; }
+  .toc {
+    grid-column: 1; grid-row: 1 / span 2; align-self: start;
+    top: calc(56px + 1rem); margin: 1.25rem 0 0;
+    max-height: calc(100vh - 56px - 2rem); overflow-y: auto; overscroll-behavior: contain;
+    font-size: .95rem;
+  }
+  .toc summary { list-style: none; pointer-events: none; padding-bottom: 0; }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc ol { position: static; max-height: none; border: 0; box-shadow: none; margin: 0; }
+}
 
 .note { border-top: 1px solid var(--border); padding: .5rem 0 1.5rem; }
 .note h2 { margin-bottom: 0; }

@@ -25,6 +25,58 @@
     });
   }
 
+  /* Notes menu on a source page: highlight the note being read; collapse to a bar on phones. */
+  function wireNotesMenu() {
+    var toc = document.querySelector(".toc");
+    if (!toc) return;
+    var details = toc.querySelector("details");
+    var links = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
+    var wide = window.matchMedia("(min-width: 900px)");
+    var clicked = null; // the note just chosen stays highlighted until the reader scrolls
+    var current = null;
+
+    function fit() { details.open = wide.matches; }
+    function noteOf(link) { return document.getElementById(link.getAttribute("href").slice(1)); }
+    function mark(link) {
+      if (link === current) return;
+      if (current) current.removeAttribute("aria-current");
+      current = link;
+      if (!link) return;
+      link.setAttribute("aria-current", "true");
+      if (wide.matches) { // keep the highlighted entry visible when the menu itself scrolls
+        var box = toc.getBoundingClientRect(), r = link.getBoundingClientRect();
+        if (r.top < box.top) toc.scrollTop -= box.top - r.top + 8;
+        else if (r.bottom > box.bottom) toc.scrollTop += r.bottom - box.bottom + 8;
+      }
+    }
+    function update() {
+      if (clicked) return mark(clicked);
+      var found = null;
+      links.forEach(function (l) {
+        if (noteOf(l).getBoundingClientRect().top <= 160) found = l;
+      });
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= root.scrollHeight - 2) {
+        found = links[links.length - 1];
+      }
+      mark(found);
+    }
+
+    links.forEach(function (l) {
+      l.addEventListener("click", function () { clicked = l; fit(); mark(l); });
+    });
+    ["wheel", "touchmove", "keydown", "pointerdown"].forEach(function (type) {
+      window.addEventListener(type, function () { clicked = null; }, { passive: true });
+    });
+    document.addEventListener("click", function (e) {
+      if (!wide.matches && !toc.contains(e.target)) details.open = false;
+    });
+    window.addEventListener("scroll", update, { passive: true });
+    wide.addEventListener("change", function () { fit(); update(); });
+    fit();
+    update();
+  }
+  wireNotesMenu();
+
   function wireFilter(inputId, emptyId) {
     var input = document.getElementById(inputId);
     if (!input) return;
