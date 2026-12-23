@@ -77,6 +77,29 @@
   }
   wireNotesMenu();
 
+  /* Categories page: show only the chosen category. The choice is the #hash, so links from
+     other pages, bookmarks and the Back button all work. */
+  function wireCategoryFilter() {
+    var links = document.querySelectorAll(".category-filter a");
+    if (!links.length) return;
+    var sections = document.querySelectorAll(".category");
+    document.getElementById("all").classList.add("filtering");
+
+    function apply() {
+      var wanted = location.hash.slice(1);
+      var known = Array.prototype.some.call(sections, function (s) { return s.id === wanted; });
+      if (!known) wanted = "all";
+      sections.forEach(function (s) { s.hidden = wanted !== "all" && s.id !== wanted; });
+      links.forEach(function (l) {
+        if (l.getAttribute("href") === "#" + wanted) l.setAttribute("aria-current", "true");
+        else l.removeAttribute("aria-current");
+      });
+    }
+    window.addEventListener("hashchange", apply);
+    apply();
+  }
+  wireCategoryFilter();
+
   function wireFilter(inputId, emptyId) {
     var input = document.getElementById(inputId);
     if (!input) return;

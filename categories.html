@@ -11,13 +11,13 @@
       try { var t = localStorage.getItem("pkl-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     })();
   </script>
-  <meta name="pkl-build" content="2d3e32d475ac">
+  <meta name="pkl-build" content="49541f510468">
   <script>
     /* Browsers may keep an old copy of this page for ~10 minutes (GitHub Pages cache).
        Ask for the current build id; if this copy is older, refresh it once. */
     (function () {
       if (!window.fetch || location.protocol === "file:") return;
-      var mine = "2d3e32d475ac";
+      var mine = "49541f510468";
       fetch("build.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; })
         .then(function (live) {
           live = (live || "").trim();
@@ -28,7 +28,7 @@
         }).catch(function () {});
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=9b6fcde77f">
+  <link rel="stylesheet" href="assets/style.css?v=ac24aa5fe6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -53,38 +53,42 @@
   </header>
   <main id="main" class="container">
 <h1>Categories</h1>
-<ul class="chips jump">
-<li><a class="chip" href="#economics">Economics <span class="count">2</span></a></li><li><a class="chip" href="#management">Management <span class="count">1</span></a></li></ul>
+<nav class="category-filter" aria-label="Filter by category">
+  <ul class="chips">
+    <li><a class="chip" href="#all" aria-current="true">All <span class="count">3</span></a></li>
+<li><a class="chip" href="#economics">Economics <span class="count">2</span></a></li><li><a class="chip" href="#management">Management <span class="count">1</span></a></li>  </ul>
+</nav>
+<div id="all">
 <section id="economics" class="category">
   <h2>Economics</h2>
-  <div class="grid"><a class="card book-card" href="book-china-keeps-disappointing.html">
-  <span class="eyebrow">Economics · article</span>
-  <h3>China keeps disappointing even the pessimists</h3>
-  <p class="muted">Ruchir Sharma</p>
-  <p class="meta">3 notes</p>
-</a>
-<a class="card book-card" href="book-why-nations-fail.html">
-  <span class="eyebrow">Economics</span>
-  <h3>Why Nations Fail</h3>
-  <p class="muted">Daron Acemoglu, James A. Robinson</p>
-  <p class="meta">11 notes</p>
-</a>
-</div>
+  <ul class="source-list">
+    <li><a href="book-china-keeps-disappointing.html">
+      <span class="source-title">China keeps disappointing even the pessimists</span>
+      <span class="source-author">Ruchir Sharma</span>
+      <span class="source-meta">article · 3 notes</span>
+    </a></li>
+    <li><a href="book-why-nations-fail.html">
+      <span class="source-title">Why Nations Fail</span>
+      <span class="source-author">Daron Acemoglu, James A. Robinson</span>
+      <span class="source-meta">book · 11 notes</span>
+    </a></li>
+  </ul>
 </section>
 <section id="management" class="category">
   <h2>Management</h2>
-  <div class="grid"><a class="card book-card" href="book-human-agent-orchestrator.html">
-  <span class="eyebrow">Management</span>
-  <h3>The Human-Agent Orchestrator</h3>
-  <p class="muted">Pascal Bornet, Nima Schei</p>
-  <p class="meta">6 notes</p>
-</a>
-</div>
+  <ul class="source-list">
+    <li><a href="book-human-agent-orchestrator.html">
+      <span class="source-title">The Human-Agent Orchestrator</span>
+      <span class="source-author">Pascal Bornet, Nima Schei</span>
+      <span class="source-meta">book · 6 notes</span>
+    </a></li>
+  </ul>
 </section>
+</div>
   </main>
   <footer class="footer container">
     <p>Updated 2026-12-23</p>
   </footer>
-  <script src="assets/app.js?v=87e1f6c949"></script>
+  <script src="assets/app.js?v=37562b317e"></script>
 </body>
 </html>

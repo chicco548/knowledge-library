@@ -157,6 +157,30 @@ h3 { font-size: 1.1rem; margin: .25rem 0; }
 .chip-plain { background: var(--surface-2); color: var(--muted); }
 .chip .count { opacity: .7; margin-left: 2px; }
 
+/* ---------- categories ---------- */
+.category-filter .chips { gap: 8px; margin: 1rem 0 1.5rem; }
+.category-filter .chip { padding: 7px 14px; font-size: .95rem; background: var(--surface-2); color: var(--text); }
+.category-filter .chip:hover { background: var(--accent-soft); }
+.category-filter .chip[aria-current] { background: var(--accent); color: var(--bg); font-weight: 600; }
+.category h2 { margin: 1.75rem 0 .5rem; }
+/* When filtering, following a link to a category keeps the filter in view. */
+.filtering .category, #all.filtering { scroll-margin-top: 100vh; }
+.source-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+.source-list li { border-bottom: 1px solid var(--border); }
+.source-list a {
+  display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) 9rem; gap: 2px 1.5rem;
+  align-items: baseline; padding: 12px 8px; color: var(--text); text-decoration: none;
+}
+.source-list a:hover { background: var(--surface-2); }
+.source-list a:hover .source-title { text-decoration: underline; }
+.source-title { font-weight: 600; color: var(--accent); }
+.source-author { color: var(--muted); font-size: .95rem; }
+.source-meta { color: var(--muted); font-size: .875rem; text-align: right; }
+@media (max-width: 760px) {
+  .source-list a { grid-template-columns: 1fr; }
+  .source-meta { text-align: left; }
+}
+
 /* ---------- reading layout ---------- */
 .reading { max-width: var(--measure); margin: 0 auto; }
 .crumbs { font-size: .875rem; color: var(--muted); margin-top: 1.25rem; }
