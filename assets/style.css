@@ -239,6 +239,9 @@ html:has(.toc) { scroll-padding-top: 8rem; }
 .anchor:hover { text-decoration: underline; }
 .summary { font-family: var(--serif); font-size: 1.1rem; line-height: 1.7; }
 
+/* Figures inside notes */
+.note img { display: block; max-width: 100%; height: auto; margin: 1.25rem auto; border-radius: 8px; }
+
 /* Tables inside notes: bordered grid, shaded header, sideways scroll on narrow screens */
 .summary table, .interpretation table {
   display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
