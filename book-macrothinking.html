@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>MacroThinking · Knowledge Library</title>
+  <script>
+    (function () {
+      try { var t = localStorage.getItem("pkl-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    })();
+  </script>
+  <meta name="pkl-build" content="823cfa60837d">
+  <script>
+    /* Browsers may keep an old copy of this page for ~10 minutes (GitHub Pages cache).
+       Ask for the current build id; if this copy is older, refresh it once. */
+    (function () {
+      if (!window.fetch || location.protocol === "file:") return;
+      var mine = "823cfa60837d";
+      fetch("build.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; })
+        .then(function (live) {
+          live = (live || "").trim();
+          if (!live || live === mine) return;
+          var key = "pkl-refreshed-" + live + "-" + location.pathname;
+          try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { return; }
+          fetch(location.href, { cache: "reload" }).then(function () { location.reload(); });
+        }).catch(function () {});
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css?v=0523784e22">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Knowledge Library</a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="categories.html" aria-current="page">Categories</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="connections.html">Connections</a>
+        <a href="search.html">Search</a>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="container">
+<article class="reading with-toc">
+  <div class="reading-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="books.html">Library</a> / <a href="categories.html#investment">Investment</a></nav>
+  <header class="book-head">
+    <h1>MacroThinking</h1>
+    <p class="byline">The Investment Boss</p>
+    <dl class="meta-grid">
+      <div><dt>Category</dt><dd><a href="categories.html#investment">Investment</a></dd></div>
+      <div><dt>Type</dt><dd>book</dd></div>
+    </dl>
+<ul class="chips"><li><span class="chip chip-plain">#macro</span></li><li><span class="chip chip-plain">#markets</span></li><li><span class="chip chip-plain">#ai</span></li></ul>  </header>
+  </div>
+
+  <nav class="toc" aria-label="Notes in this source">
+    <details open>
+    <summary>Notes</summary>
+    <ol><li><a href="#l-ultimo-ciclo-economico-2009-2021">L ultimo ciclo economico (2009-2021)</a> <span class="muted"></span></li><li><a href="#il-nuovo-ciclo-economico-2021">Il Nuovo ciclo economico (2021-….)</a> <span class="muted"></span></li><li><a href="#interest-rates">Interest Rates</a> <span class="muted"></span></li><li><a href="#government-debt">Government Debt</a> <span class="muted"></span></li><li><a href="#yield-curve">Yield Curve</a> <span class="muted"></span></li><li><a href="#manufacturing-pmi">Manufacturing PMI</a> <span class="muted"></span></li><li><a href="#inflation">Inflation</a> <span class="muted"></span></li><li><a href="#occupazione">Occupazione</a> <span class="muted"></span></li><li><a href="#pil">PIL</a> <span class="muted"></span></li><li><a href="#asset-allocation-nei-quattro-regimi-macro">Asset allocation nei quattro regimi macro</a> <span class="muted"></span></li><li><a href="#ciclo-dell-ai">Ciclo dell AI</a> <span class="muted"></span></li><li><a href="#come-si-costruisce-un-portafoglio-ai-oggi-2025">Come si costruisce un portafoglio AI oggi (2025)</a> <span class="muted"></span></li><li><a href="#rame-litio-nickel">RAME/LITIO/NICKEL</a> <span class="muted"></span></li><li><a href="#exchange-rate-hedge">EXCHANGE RATE &amp; HEDGE</a> <span class="muted"></span></li></ol>
+    </details>
+  </nav>
+
+  <div class="reading-body">
+  <section class="note" id="l-ultimo-ciclo-economico-2009-2021">
+    <h2><a class="anchor" href="#l-ultimo-ciclo-economico-2009-2021">L ultimo ciclo economico (2009-2021)</a></h2>
+    <div class="summary my-notes-main"><p>Dopo la crisi finanziaria del 2008 le banche centrali hanno adottato politiche monetarie straordinariamente espansive: tassi di interesse prossimi allo zero, acquisti massicci di obbligazioni e un'espansione della base monetaria senza precedenti in tempi di pace.</p>
+<p>Il risultato è stato un mondo in cui il costo del denaro ha smesso di essere un vincolo. Le imprese potevano finanziarsi a tassi irrisori</p>
+<p>In un simile contesto <strong>la crescita dell'esposizione azionaria appariva non solo razionale, ma inevitabile</strong>.</p>
+<p>L'assenza quasi totale di inflazione ha consolidato questo scenario. Globalizzazione, tecnologia e abbondanza di manodopera hanno mantenuto i prezzi stabili nonostante l'enorme liquidità immessa nel sistema.</p></div>
+    
+  </section>
+  <section class="note" id="il-nuovo-ciclo-economico-2021">
+    <h2><a class="anchor" href="#il-nuovo-ciclo-economico-2021">Il Nuovo ciclo economico (2021-….)</a></h2>
+    <div class="summary my-notes-main"><p>Questa condizione è terminata nel 2021-2022. Le riaperture post-pandemia hanno fatto esplodere la domanda proprio mentre le catene di approvvigionamento erano ancora fragili.</p>
+<p>A questa dinamica si è aggiunto l'intensità degli stimoli monetari e fiscali tra 2020 e 2021.</p>
+<p>Il risultato è stato un'accelerazione dei prezzi senza precedenti recenti. L'inflazione CPI USA è passata dall'1,4% del 2020 all'8,0% del giugno 2022.</p>
+<p>La Federal Reserve ha portato il tasso di riferimento dallo 0% a oltre il 5% in meno di dodici mesi.</p></div>
+    
+  </section>
+  <section class="note" id="interest-rates">
+    <h2><a class="anchor" href="#interest-rates">Interest Rates</a></h2>
+    <div class="summary my-notes-main"><p>I tassi d'interesse si trasmettono all'economia attraverso tre canali principali.</p>
+<p><strong>Primo canale: l’economia reale</strong></p>
+<p>Quando una banca centrale alza i tassi lo fa perché <strong>la domanda sta crescendo a un ritmo superiore alla capacità dell'economia</strong>. Quando il tasso ufficiale sale, mutui, prestiti aziendali e credito al consumo diventano più costosi.</p>
+<p>Il movimento opposto avviene quando l'economia rallenta troppo. <strong>Ridurre il costo del denaro serve a stimolare consumi e investimenti</strong>.</p>
+<p><strong>Secondo canale: il mercato obbligazionario</strong></p>
+<p>Quando i tassi salgono, le obbligazioni già emesse scendono di prezzo perché le nuove offrono cedole più elevate. È matematica finanziaria, non emotività.</p>
+<p>Consideriamo un'obbligazione decennale emessa nel 2020 con cedola dell'1%.</p>
+<p>Nel 2023, con tassi al 4%, nessuno vuole più quell'obbligazione all'1%: per renderla appetibile, il suo prezzo deve scendere abbastanza da generare un rendimento complessivo (cedola + guadagno in conto capitale) vicino al 4%.</p>
+<p><strong>Terzo canale: il mercato azionario e le valute</strong></p>
+<p>Nel mercato azionario il canale di trasmissione è diverso ma altrettanto decisivo: il <strong>tasso di sconto applicato ai flussi di cassa futuri</strong>.</p>
+<p>Ogni azione rappresenta, il valore attuale di tutti gli utili che l'azienda genererà in futuro. Per calcolare quel valore, gli analisti attualizzano i flussi di cassa futuri usando un tasso di sconto. Se il tasso privo di rischio passa dallo 0% al 4%, il valore attuale degli utili futuri si riduce automaticamente.</p>
+<p>I tassi influenzano anche i movimenti delle <strong>valute</strong> e i flussi di capitale. Se gli Stati Uniti offrono rendimenti significativamente più elevati dell'Eurozona, i capitali internazionali tendono a spostarsi verso gli USA e il dollaro si rafforza.</p>
+<p><img alt="Grafico: tasso di riferimento della Federal Reserve, 2000–2025" src="images/macrothinking/federal-funds-rate.jpeg" /></p></div>
+    
+  </section>
+  <section class="note" id="government-debt">
+    <h2><a class="anchor" href="#government-debt">Government Debt</a></h2>
+    <div class="summary my-notes-main"><p>Il dibattito sul debito pubblico è dominato da una narrativa tanto intuitiva quanto fuorviante: “più il debito è alto, maggiore è il rischio di fallimento”.</p>
+<p><strong>gli Stati non funzionano come le famiglie</strong>. Non hanno un orizzonte di vita finito. Possono rifinanziare continuamente il proprio debito, a patto che il mercato sia disposto a prestare loro denaro a tassi sostenibili.</p>
+<p>Per questo motivo la domanda corretta non è: “Quanto debito ha questo Paese?” ma: “A quali condizioni può finanziarlo?”</p>
+<p>La sostenibilità non dipende dal debito in sé, ma dipende da quattro fattori chiave:</p>
+<p>1) La fiducia del mercato nella capacità del Paese di restituire il denaro;</p>
+<p>2) La profondità del sistema finanziario domestico, ossia la presenza di investitori interni che acquistano titoli pubblici;</p>
+<p>3) La valuta di emissione;</p>
+<p>4) La banca centrale: se è credibile e agisce come prestatore di ultima istanza, il rischio percepito si riduce drasticamente.</p>
+<p>Anche quando il rapporto debito/PIL cresce, ciò che realmente conta è la capacità del Paese di rinnovare il proprio debito in una valuta globale che funge da bene rifugio. Questo spiega perché un rendimento del US Treasury a 10 anni intorno al 4,1% rimanga perfettamente sostenibile: è il prezzo di <strong>un asset considerato essenziale</strong> dal sistema finanziario internazionale</p>
+<p>L’area euro non assomiglia né agli Stati Uniti né al Giappone. Il suo debito è emesso in una valuta comune ma non esiste un’unione fiscale né un Tesoro federale. Gli Stati membri condividono la moneta ma non condividono pienamente il rischio di credito</p>
+<p>un Bund non è un BTP, pur essendo denominati nella stessa valuta.</p>
+<p>Il Giappone è l’esempio che annulla ogni narrativa semplicistica sul debito pubblico. Con un rapporto debito/PIL superiore al 230%, dovrebbe essere uno dei Paesi più rischiosi al mondo. Invece, il rendimento del JGB decennale è “solo” del 2% dopo essere stato addirittura negativo dal 2016 a fine 2021.</p>
+<p>Tre elementi spiegano questa apparente anomalia:</p>
+<p>1) Il debito è detenuto in larga parte da investitori domestici</p>
+<p>2) La Bank of Japan controlla attivamente la curva dei rendimenti, acquistando una quota enorme di titoli e impedendo movimenti disordinati dei tassi.</p>
+<p>3) Il Giappone ha un avanzo strutturale delle partite correnti, che alimenta la domanda interna di asset in yen.</p>
+<p>Questo sistema produce stabilità, nonostante un debito gigantesco.</p>
+<p>Il caso giapponese dimostra una verità: il debito non è un problema quando il mercato crede che tu sia in grado di ripagarlo; diventa un problema quando il mercato dubita di te, anche se il debito è basso.</p></div>
+    
+  </section>
+  <section class="note" id="yield-curve">
+    <h2><a class="anchor" href="#yield-curve">Yield Curve</a></h2>
+    <div class="summary my-notes-main"><p>La curva dei rendimenti è uno degli strumenti più potenti per comprendere il funzionamento di un’economia avanzata. Il controllo avviene attraverso tre leve principali:</p>
+<p><strong>Il tasso ufficiale: l’àncora della parte corta della curva</strong></p>
+<p>La parte breve della curva (1–2 anni) riflette quasi esclusivamente le decisioni immediate della banca centrale. ogni rialzo o taglio del tasso ufficiale si traduce rapidamente in movimenti sulla curva breve.</p>
+<p><strong>La gestione delle aspettative: la leva più potente sulla parte lunga</strong></p>
+<p>La parte lunga della curva (10–30 anni) non reagisce solo ai tassi attuali, ma soprattutto a ciò che il mercato crede accadrà. È qui che entra in gioco la <strong>forward guidance</strong>: il modo in cui la banca centrale comunica le proprie intenzioni future.</p>
+<p>È sufficiente un cambiamento di tono per modificare l’intera struttura dei tassi.</p>
+<p><strong>Gli interventi diretti: QE, QT e controllo esplicito della curva</strong></p>
+<p>le banche centrali possono intervenire direttamente sui mercati obbligazionari:</p>
+<ul>
+<li><strong>QE (Quantitative Easing)</strong> → La banca centrale acquista grandi quantità di titoli - spesso Treasury o bond governativi a lunga scadenza - immettendo riserve nel sistema bancario. In questo modo aumenta la liquidita` del sistema e abbassa il costo del capitale, perche i rendimenti obbligazionari scendono. Nel QE pandemico del 2020–2021 il bilancio ha superato addirittura <strong>8.900 miliardi</strong></li>
+<li><strong>QT (Quantitative Tightening)</strong> → riduzione del bilancio, che spinge i rendimenti al rialzo e riduce la liquidità. Nel ciclo 2022–2024, la Fed ha ridotto il bilancio di oltre <strong>1.400 miliardi</strong>.</li>
+</ul>
+<p><img alt="Grafico: evoluzione del bilancio della Federal Reserve, 2003–2024" src="images/macrothinking/fed-balance-sheet.jpeg" /></p>
+<p>nel caso del Giappone, attraverso lo <strong>Yield Curve Control</strong>, la banca centrale impone un tetto massimo al rendimento decennale e interviene ogni volta che il mercato tende a superarlo.</p>
+<p>Ma per comprendere davvero la logica macro è necessario capire <em>cosa</em> significa la forma della curva.</p>
+<ul>
+<li>In condizioni considerate “normali”, <strong>la curva dei rendimenti è crescente</strong>: i titoli di Stato a lunga scadenza offrono rendimenti più elevati rispetto a quelli a breve. Un orizzonte temporale più lungo comporta maggiore incertezza su inflazione, crescita economica, liquidità e rischio sovrano; per questo gli investitori richiedono un premio aggiuntivo per impegnare il capitale a lungo termine.</li>
+<li>Quando questo premio aumenta in modo significativo, <strong>la curva si presenta ripida</strong>, segnalando che il mercato percepisce rischi futuri elevati rispetto al presente.</li>
+<li>Quando invece il premio si riduce quasi a zero, la curva tende ad <strong>appiattirsi</strong>, indicando che il mercato considera simili i rischi associati alle scadenze brevi e lunghe.</li>
+<li>La configurazione più anomala è la <strong>curva invertita</strong>, nella quale i rendimenti a breve superano quelli a lungo. In questa fase il mercato teme il breve periodo, non il lungo. Storicamente, una curva invertita persistente ha preceduto molte recessioni.</li>
+</ul>
+<p>Dal punto di vista operativo, la curva dei rendimenti è uno dei segnali più utili per interpretare la fase del ciclo macro:</p>
+<ul>
+<li><strong>curva ripida → early cycle</strong>. Favorisce la crescita economica, la domanda di credito e, in genere, i settori ciclici.</li>
+<li><strong>curva piatta → late cycle</strong>. Riduce il premio per la duration, aumenta il valore della selezione settoriale e suggerisce prudenza.</li>
+<li><strong>curva invertita → rischio recessione.</strong> Storicamente segnala una politica monetaria troppo restrittiva e la possibilità di un taglio dei tassi nei 12–24 mesi successivi.</li>
+</ul>
+<p>La curva non è uno strumento di trading. È una bussola macro.</p>
+<p><img alt="Grafico: forme tipiche della curva dei rendimenti (ripida, piatta, invertita)" src="images/macrothinking/yield-curve-shapes.jpeg" /></p>
+<p><strong>Come puoi monitorare QE e QT in modo pratico</strong></p>
+<p>Se vuoi una sintesi immediata del regime di liquidità è sufficiente il bilancio della Federal Reserve: quando la linea sale sei in fase di espansione (QE), quando scende sei in fase di drenaggio</p>
+<p>Il punto essenziale è che <strong>il QE amplifica l’effetto dei tassi bassi, mentre il QT amplifica quello dei tassi alti</strong>. Gli investitori che osservano solo la politica dei tassi, ignorando il bilancio delle banche centrali, vedono solo metà del quadro.</p>
+<p>Un ETF obbligazionario con duration media attorno a 7–10 anni può subire perdite nell’ordine del 7–10% per ogni punto percentuale di aumento dei tassi.</p>
+<p>Negli Stati con alto debito e istituzioni percepite come meno solide, la parte lunga della curva reagisce in modo non lineare agli shock. L’Italia ne è un esempio evidente: nei periodi di tensione politica o fiscale, i rendimenti salgono più rapidamente rispetto ai Paesi “core”, amplificando il rischio di prezzo per chi detiene duration elevate. Non è una lettura teorica: lo spread BTP–Bund del 2011–2012 - oltre 500 punti base - generò perdite significative sui titoli a lunga scadenza, pur senza alcun default. Il mercato penalizzava la fragilità dell’architettura dell’euro, non il debito italiano in sé.</p></div>
+    
+  </section>
+  <section class="note" id="manufacturing-pmi">
+    <h2><a class="anchor" href="#manufacturing-pmi">Manufacturing PMI</a></h2>
+    <div class="summary my-notes-main"><p>Negli Stati Uniti l’indicatore che domina l’attenzione dei mercati è: <strong>l’ISM manifatturiero</strong>.</p>
+<p>Non perché il settore manifatturiero pesi molto nel PIL - è il contrario - ma perché è <strong>la parte dell’economia che reagisce per prima</strong> ai turning point del ciclo.</p>
+<p>nell’ISM manifatturiero sono quattro le variabili che guidano la lettura del ciclo:</p>
+<ul>
+<li><strong>New Orders</strong>: indicano la domanda futura. Valori sotto 45 segnalano una contrazione in arrivo.</li>
+<li><strong>Prices</strong>: misurano le pressioni inflattive a monte. La discesa sotto 50 segnala disinflazione nella pipeline produttiva.</li>
+<li><strong>Employment</strong>: anticipa la dinamica del mercato del lavoro industriale. Valori sotto 50 indicano un raffreddamento della domanda.</li>
+<li><strong>Inventories</strong> (insieme a Customers’ Inventories): aiutano a capire se la produzione dovrà aumentare o ridursi nei mesi successivi.</li>
+</ul>
+<p>Quando questi componenti si muovono in modo coerente, il messaggio sul ciclo è spesso chiaro <strong>mesi prima</strong> che lo confermino PIL, inflazione o occupazione ufficiale.</p>
+<p><img alt="Tabella: indici ISM Services PMI e Manufacturing PMI" src="images/macrothinking/ism-pmi.jpeg" /></p></div>
+    
+  </section>
+  <section class="note" id="inflation">
+    <h2><a class="anchor" href="#inflation">Inflation</a></h2>
+    <div class="summary my-notes-main"><p>Il <strong>Consumer Price Index (CPI)</strong> è pubblicato mensilmente dal Bureau of Labor Statistics ed è il primo grande dato inflattivo che il mercato riceve ogni mese.</p>
+<p>Il <strong>Personal Consumption Expenditures Price Index (PCE)</strong> è pubblicato dal Bureau of Economic Analysis ed è la misura ufficialmente utilizzata dalla Federal Reserve. La Fed ha un <strong>target di inflazione del 2% nel lungo periodo sul PCE headline</strong>.</p>
+<p>Il PCE differisce dal CPI per diversi aspetti strutturali:</p>
+<ul>
+<li>peso inferiore degli Alloggi o rispetto al CPI;</li>
+<li>migliore rappresentazione della sanità</li>
+</ul>
+<p>la Fed osserva soprattutto il <strong>Core PCE</strong>.</p>
+<ul>
+<li>un <strong>Core PCE tra 1,8% e 2,4%</strong> è coerente con la stabilità dei prezzi;</li>
+<li>valori <strong>oltre il 3%</strong> indicano una dinamica inflattiva non ancora compatibile con l’obiettivo di lungo periodo.</li>
+</ul>
+<p>Il CPI misura ciò che il consumatore percepisce oggi.</p>
+<p>Il PCE misura ciò che la Fed può tollerare nel lungo periodo.</p></div>
+    
+  </section>
+  <section class="note" id="occupazione">
+    <h2><a class="anchor" href="#occupazione">Occupazione</a></h2>
+    <div class="summary my-notes-main"><p>Il rapporto ufficiale sull’occupazione È composto da due indagini distinte:</p>
+<ul>
+<li>Nonfarm Payrolls (posti di lavoro creati)</li>
+<li><strong>Unemployment Rate</strong> → grado di maturità o deterioramento del ciclo</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Indicatore</th>
+<th>Area di equilibrio</th>
+<th>Zona di tensione</th>
+<th>Zona di deterioramento</th>
+<th>Lettura macro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nonfarm Payrolls</td>
+<td>150k – 200k</td>
+<td>&gt; 200k</td>
+<td>&lt; 75k – 100k</td>
+<td>Troppo forti → Fed prudente; troppo deboli → rischio domanda</td>
+</tr>
+<tr>
+<td>Unemployment Rate</td>
+<td>3,8 – 4,2 %</td>
+<td>&lt; 3,7 %</td>
+<td>≥ 4,5 %</td>
+<td>Segnale di maturità o rottura del ciclo</td>
+</tr>
+</tbody>
+</table></div>
+    
+  </section>
+  <section class="note" id="pil">
+    <h2><a class="anchor" href="#pil">PIL</a></h2>
+    <div class="summary my-notes-main"><p><strong>Come leggere il PIL in 30 secondi</strong></p>
+<ul>
+<li>Parti dai <strong>consumi</strong>: se il contributo è robusto e non concentrato solo sui servizi essenziali, la domanda interna è ancora il pilastro del ciclo.</li>
+<li>Passa agli <strong>investimenti fissi</strong>: se restano positivi o accelerano, le imprese credono nella domanda futura; se rallentano bruscamente, stanno proteggendo margini e cassa.</li>
+<li>Guarda le <strong>scorte</strong>: un contributo molto positivo indica una crescita fragile, gonfiata dalla produzione; un contributo significativamente negativo segnala vendite superiori alla produzione e domanda reale forte.</li>
+<li>Interpreta <strong>import</strong> ed <strong>export</strong>: importazioni in aumento insieme a consumi solidi sono un segnale di economia vivace, non di debolezza; importazioni in calo, a parità di altre condizioni, suggeriscono un raffreddamento della domanda.</li>
+<li>Osserva la spesa pubblica: se è l’unica voce che sostiene la crescita, il ciclo dipende dalla politica fiscale; se si aggiunge a consumi e investimenti, amplifica un’espansione già in corso.</li>
+</ul>
+<p>In definitiva chiediti se la crescita è sana (consumi + investimenti, scorte sotto controllo), artificiale (scorte e spesa pubblica dominanti)</p>
+<ul>
+<li><strong>Trend</strong>: Tre mesi consecutivi di miglioramento contano più di un singolo dato forte. Tre mesi consecutivi di peggioramento contano più di un singolo dato debole. È la traiettoria, non l’oscillazione mensile, a definire il regime.</li>
+</ul>
+<p><img alt="Tabella: PIL USA e contributi delle componenti, 2022–Q2 2025" src="images/macrothinking/us-gdp-contributions.jpeg" /></p></div>
+    
+  </section>
+  <section class="note" id="asset-allocation-nei-quattro-regimi-macro">
+    <h2><a class="anchor" href="#asset-allocation-nei-quattro-regimi-macro">Asset allocation nei quattro regimi macro</a></h2>
+    <div class="summary my-notes-main"><p>I mercati finanziari non si muovono perché sono “ottimisti” o “spaventati”. Si muovono perché ogni dato macroeconomico aggiorna, spesso in modo improvviso, la visione degli investitori sul futuro dell’economia.</p>
+<p>basta osservare un caso reale. Il <strong>10 novembre 2022</strong>, il Bureau of Labor Statistics pubblicò il dato sull’inflazione core di ottobre: <strong>6,3% contro il 6,5% atteso.</strong></p>
+<p>fu sufficiente per generare una delle reazioni più forti del decennio: <strong>il Nasdaq chiuse la seduta con un rialzo del +7,35%</strong></p>
+<p>Non era entusiasmo. Era un cambio nella narrativa macro. Quel dato suggeriva per la prima volta, dopo mesi di inflazione ostinata, che <strong>la disinflazione stava prendendo forma.</strong></p>
+<p>Gli stessi numeri assumono significati diversi a seconda della fase del ciclo economico. Per esempio con <strong>Inflazione alta ogni dato forte è una minaccia</strong> (Retail Sales forti → rischio di persistenza inflattiva. Vale la regola  good news → bad news.</p>
+<table>
+<thead>
+<tr>
+<th>Regime macro</th>
+<th>Contesto macro dominante</th>
+<th>Asset favoriti</th>
+<th>Asset penalizzati</th>
+<th>Logica di portafoglio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inflazione alta</td>
+<td>Prezzi persistenti sopra target, lavoro teso</td>
+<td>Commodities, energy, value, TIPS, cash</td>
+<td>Duration, growth, high multiple equity</td>
+<td>Protezione dal rialzo dei tassi reali e del costo capitale</td>
+</tr>
+<tr>
+<td>Disinflazione</td>
+<td>Inflazione in rientro, crescita che regge</td>
+<td>Treasury 5–10Y, growth, IG credit</td>
+<td>Commodities cicliche</td>
+<td>Espansione dei multipli e allentamento finanziario</td>
+</tr>
+<tr>
+<td>Crescita debole</td>
+<td>Domanda fragile, margini sotto pressione</td>
+<td>Quality equity, low vol, oro, Treasury</td>
+<td>Ciclici, high yield</td>
+<td>Selezione, difesa dei margini, aumento dispersione</td>
+</tr>
+<tr>
+<td>Recessione</td>
+<td>Calo coordinato di attività e utili</td>
+<td>Treasury long, cash, oro, difensivi</td>
+<td>Equity ciclica, high yield</td>
+<td>Preservazione del capitale e gestione del drawdown</td>
+</tr>
+</tbody>
+</table></div>
+    
+  </section>
+  <section class="note" id="ciclo-dell-ai">
+    <h2><a class="anchor" href="#ciclo-dell-ai">Ciclo dell AI</a></h2>
+    <div class="summary my-notes-main"><p>il mondo cambia anche per motivi indipendenti dalla politica monetaria: cambia quando arriva una tecnologia in grado di modificare il funzionamento dell’economia dall’interno.</p>
+<p>Sono le <strong>General Purpose Technologies (GPT)</strong>: elettricità, motore a combustione, informatica, Internet. L’intelligenza artificiale appartiene a questa categoria.</p>
+<p>Le GPT seguono una sequenza prevedibile</p>
+<ol>
+<li>
+<p><strong>Build-out massiccio</strong> - si investe molto più di quanto l’economia riesca a utilizzare nell’immediato.</p>
+</li>
+<li>
+<p><strong>Eccesso apparente di capacità</strong> - margini sotto pressione, ritorni incerti, scetticismo diffuso.</p>
+</li>
+<li>
+<p><strong>Sblocco della produttività</strong> - una volta completata l’infrastruttura e riorganizzati i processi, la TFP (Total Factor Productivity) esplode.</p>
+</li>
+</ol>
+<p><strong>Tabella 4.1 - Le grandi General Purpose Technologies: investimenti, cicli e impatto sulla produttività</strong></p>
+<table>
+<thead>
+<tr>
+<th>GPT</th>
+<th>Caratteristica prevalente</th>
+<th>Fase iniziale</th>
+<th>Effetto produttività (storico)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elettricità (1890–1920)</td>
+<td>Automazione fisica</td>
+<td>Investimenti altissimi, margini compressi</td>
+<td>+1,8% TFP annuo (stima storica)</td>
+</tr>
+<tr>
+<td>Internet (1995–2005)</td>
+<td>Digitalizzazione processi</td>
+<td>Build-out fibra + server</td>
+<td>+1,2% TFP annuo (dopo il 2005)</td>
+</tr>
+<tr>
+<td><strong>AI</strong> (2023–oggi)</td>
+<td>Automazione cognitiva + fisica</td>
+<td>CAPEX esplosivo, riorganizzazione lenta</td>
+<td>+0,3–0,6% TFP annuo (stime iniziali)</td>
+</tr>
+</tbody>
+</table>
+<p>Gran parte delle stime attuali sull’impatto dell’AI - compreso il “famoso” +0,3–0,6% di TFP annuo - riguarda soltanto il lato cognitivo: automatizzare decisioni, migliorare forecast, ridurre errori, velocizzare processi. Ma la TFP accelera davvero quando una tecnologia modifica <em>la produzione fisica</em>, non solo i flussi informativi.</p>
+<p>Per questo la robotica intelligente è centrale, ed è sorprendente quanto sia ancora sottopesata nelle analisi macro.</p>
+<p>Le stime TFP dell’AI (0,3–0,6%) non includono <strong>nulla di tutto questo.</strong> Misurano soltanto la parte cognitiva della GPT, non quella fisica. Quando AI cognitiva e robotica autonoma convergeranno, l’effetto sulla crescita potenziale sarà molto più vicino all’elettricità che a Internet.</p>
+<p>L’intelligenza artificiale è una tecnologia che modifica la produttività, ma non lo fa in maniera lineare. Come ogni grande General Purpose Technology, segue una dinamica in tre fasi: prima comprime i margini, poi li stabilizza, poi li espande. Prima richiede investimenti, poi costringe a riorganizzare capitale e lavoro, infine fa emergere una nuova frontiera di efficienza. Per un investitore non è importante ciò che la tecnologia fa oggi, ma ciò che obbligherà l’economia a diventare domani.</p>
+<p><strong>la produttività cresce quando l’AI cambia i processi</strong>, non quando viene aggiunta a quelli vecchi. Immagina di essere nel 1892: le fabbriche installavano motori elettrici ma continuavano a usare layout progettati per il vapore. Per vent'anni, la produttività rimase ferma. Poi, negli anni '20, qualcuno capì che dovevi ricostruire la fabbrica attorno al motore elettrico, non aggiungere l'elettricità alla fabbrica vecchia. Quando lo fecero, la produttività manifatturiera raddoppiò quasi overnight.</p>
+<p><strong>Tabella 4.2 - (struttura dei costi dell’AI)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Voce di costo</th>
+<th>Quanto pesa</th>
+<th>Chi sono i beneficiari</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPU/acceleratori</td>
+<td>40-50% del CAPEX</td>
+<td>NVIDIA, TSMC, AMD, packaging avanzato</td>
+</tr>
+<tr>
+<td>Data center (costruzione)</td>
+<td>25-30% del CAPEX</td>
+<td>REIT data center, cemento, acciaio, HVAC industriale</td>
+</tr>
+<tr>
+<td>Energia (contratti PPA pluriennali)</td>
+<td>15-20% OPEX ricorrente</td>
+<td>utilities con capacità espandibile, gas naturale, rinnovabili con off-take garantiti</td>
+</tr>
+<tr>
+<td>Rete elettrica (trasformatori, cavi)</td>
+<td>10-15% del CAPEX infrastrutturale</td>
+<td><strong>rame</strong> (0,5 Mt/anno solo per data center entro 2030), trasformatori ad alta tensione, midstream elettrico</td>
+</tr>
+<tr>
+<td>Raffreddamento e cooling</td>
+<td>5-10% OPEX</td>
+<td>sistemi di raffreddamento a liquido, water management, tecnologie criogeniche</td>
+</tr>
+</tbody>
+</table>
+<p>Chiedersi se sia “inflattiva” o “deflattiva” è fuorviante: è entrambe le cose</p>
+<p>Questa è <strong>disinflazione “buona”</strong>, quella che nasce dalla tecnologia, non dalla recessione indotta dai tassi.</p>
+<p>Sul lato fisico, la traiettoria è diversa. I data center americani consumavano [intorno a 100 TWh nel 2020; nel 2024 superano già i 180 TWh]</p>
+<p>i data center possano arrivare a rappresentare tra il 6% e il 12% dei consumi elettrici nazionali. Dire che l’AI è “solo software” è macroeconomicamente falso. È software che richiede <strong>capitale fisico massiccio</strong>.</p>
+<p>Per un portafoglio questo implica che, nella fase di build-out, la vera esposizione all’AI passa da:</p>
+<ul>
+<li>energia e utilities che possono espandere capacità reale;</li>
+<li>produttori e fornitori di rame e materiali critici;</li>
+<li>operatori di infrastrutture regolamentate</li>
+<li>REIT di data center e infrastrutture digitali.</li>
+</ul>
+<p>La seconda fase si apre quando una parte significativa del capex è stata già fatta e l’infrastruttura di base è in piedi.</p>
+<p>La tecnologia smette di essere un costo fisso e diventa un moltiplicatore di produttività.</p>
+<p>Per un portafoglio, questa fase non si intercetta comprando “AI” in astratto, ma aumentando gradualmente l’esposizione a:</p>
+<ul>
+<li>logistica avanzata e trasporti che sfruttano AI per ottimizzare percorso, carico, rotazione;</li>
+<li>robotica industriale e automazione di fabbrica;</li>
+<li>retailer e produttori che mostrano miglioramento strutturale dei margini grazie a supply chain AI-driven, non solo grazie alla leva sui prezzi;</li>
+<li>servizi di manutenzione e infrastruttura che integrano AI per ridurre downtime e costi operativi.</li>
+</ul>
+<p>La terza fase è quella che la narrativa tende a descrivere come “il futuro”: l’AI pervasiva, i margini altissimi, le aziende che scalano con costi marginali quasi nulli.</p>
+<p>La prima rivoluzione digitale (cloud, software, piattaforme) si è sviluppata in regime di <strong>ZIRP (Zero Interest Rate Policy)</strong>, cioè con tassi ufficiali vicini allo zero per anni</p>
+<p>Nel ciclo AI, con tassi reali positivi e un tasso neutrale più alto, l’espansione dei multipli è strutturalmente più difficile. Investire nell’AI oggi come se il costo del capitale fosse rimasto quello del 2015 è un errore di prima grandezza.</p>
+<ul>
+<li>la crescita degli utili dovrà fare più lavoro dei multipli;</li>
+<li>non tutta la crescita “legata all’AI” verrà premiata allo stesso modo: sopravvivranno i modelli realmente scalabili, non quelli che semplicemente parlano di AI.</li>
+</ul></div>
+    
+  </section>
+  <section class="note" id="come-si-costruisce-un-portafoglio-ai-oggi-2025">
+    <h2><a class="anchor" href="#come-si-costruisce-un-portafoglio-ai-oggi-2025">Come si costruisce un portafoglio AI oggi (2025)</a></h2>
+    <div class="summary my-notes-main"><p>Nella fase 2023–2027 siamo ancora nel pieno del <strong>build-out fisico</strong>.</p>
+<p>Tradotto nella logica di portafoglio oggi:</p>
+<ul>
+<li>ha senso una componente strutturale su energia e utilities con capacità reale di espansione</li>
+<li>ha senso una presenza misurata ma intenzionale in materiali critici (rame in primis) e in esposizioni legate all’elettrificazione e alla rete;</li>
+<li>ha senso considerare con attenzione i veicoli che espongono a infrastrutture regolamentate e a data center</li>
+<li>In parallelo, è razionale iniziare a costruire, in modo progressivo, esposizioni selettive verso i futuri <strong>beneficiari dell’efficienza</strong>: logistica, automazione, robotica industriale, reti di distribuzione e aziende che dimostrano - nei numeri, non nelle presentazioni - miglioramenti strutturali di margini, rotazione delle scorte, produttività per dipendente.</li>
+</ul>
+<p><strong>La regola nascosta dei grandi cicli tecnologici:</strong> il mercato paga prima chi costruisce l’infrastruttura, poi chi la usa per diventare più efficiente, e solo alla fine chi scala modelli a costo marginale quasi zero. L’AI non farà eccezione.</p>
+<p>[La domanda allora non è più “quale sarà il paese più innovativo?”, ma:] <strong>chi ha già oggi l’ecosistema completo per trasformare l’AI in crescita economica reale, sostenuta, geopoliticamente protetta e finanziata senza frizioni?</strong></p>
+<p>[La risposta […] è una sola:] <strong>gli Stati Uniti.</strong></p>
+<ol>
+<li>gli Stati Uniti hanno <strong>l’unico mercato dei capitali al mondo in grado di finanziare, ogni anno, un intero ciclo tecnologico globale</strong>.</li>
+</ol>
+<ul>
+<li>il mercato obbligazionario USA vale circa <strong>$46,9 trilioni</strong> [(2024, SIFMA):] è dell’ordine della somma di Europa + Giappone;</li>
+<li>nel periodo 2020–2023, il venture capital statunitense ha assorbito <strong>il 52% degli investimenti globali</strong></li>
+</ul>
+<ol start="2">
+<li>Gli Stati uniti hanno <strong>Immigrazione qualificata</strong> con la capacità di attrarre e trattenere capitale umano di élite.</li>
+</ol>
+<ul>
+<li><strong>44%</strong> dei fondatori di unicorn USA è nato all’estero</li>
+<li>L’Europa forma buoni ingegneri e poi li perde; la Cina forma masse di laureati STEM, ma una parte dei profili più forti punta comunque a PhD e postdoc americani; l’India è ormai il principale fornitore di talenti per le Big Tech</li>
+</ul>
+<ol start="3">
+<li><strong>Gli Stati uniti hanno una forte politica industriale + Big Tech: lo Stato non sostituisce il mercato, lo amplifica</strong></li>
+</ol>
+<ul>
+<li>il settore pubblico finanzia la frontiera tecnologica, il settore privato la scala.</li>
+<li>La Cina ha piani industriali ancora più grandi, ma poggiano su un sistema finanziario bancocentrico e meno trasparente;</li>
+<li>l’Europa ha annunci e piani, ma una capacità di esecuzione e finanziamento molto inferiore;</li>
+<li>gli USA hanno contemporaneamente il capitale privato, la capacità fiscale, la domanda interna e le aziende esecutrici.</li>
+<li>Quando si parla di “Big Tech” , molti continuano a pensarle come un settore. È un errore concettuale. Oggi funzionano come <strong>infrastrutture nazionali</strong>, con tre caratteristiche tipiche delle utilities: investono come Stati sovrani, forniscono servizi essenziali alla vita economica e sono integrate nella sicurezza nazionale. Le Big Tech investono <strong>il doppio delle infrastrutture elettriche degli Stati Uniti</strong>. È una crescita che non ha precedenti fuori da una mobilitazione di guerra o da un piano industriale nazionale. La differenza è che qui lo fa il settore privato.</li>
+</ul>
+<p><strong>Le fragilità strutturali degli Stati Uniti</strong></p>
+<ol>
+<li>Il debito [lordo ha superato 38.000 miliardi di dollari,] pari a <strong>circa il 125/130% del PIL</strong>.</li>
+</ol>
+<p>Il costo della leva è la vera fragilità:</p>
+<ul>
+<li>2023: interessi = <strong>2,4% del PIL</strong></li>
+<li>2025: <strong>3,1–3,2%</strong></li>
+<li>2055: <strong>circa 5,4% del PIL</strong>, pari a <strong>~28% delle entrate federali</strong></li>
+</ul>
+<p>Significa che <strong>uno ogni quattro dollari di tasse</strong> finanzierà esclusivamente gli interessi. Non sanità, non difesa, non infrastrutture: solo il costo della struttura del debito.</p>
+<p>Gli Stati Uniti non rischiano la solvibilità. Rischiano una progressiva erosione dello spazio di policy.</p>
+<ol start="2">
+<li><strong>Housing shortage</strong> [: il vincolo sociale che diventa vincolo macro]</li>
+</ol>
+<p>L’housing americano soffre una carenza sistemica: <strong>3,7 milioni di abitazioni mancanti</strong>. Il Paese costruisce in modo sistematico <strong>meno case di quante ne servirebbero</strong> [per mantenere stabile il rapporto tra stock abitativo e nuove famiglie formate.]</p>
+<p>Gli Stati Uniti hanno costruito la loro leadership globale anche grazie alle città-motore del sapere: New York, Boston, San Francisco, Seattle. Oggi queste città sono inaccessibili per gran parte dei lavoratori mediani: è un ostacolo alla crescita, non un semplice problema sociale.</p>
+<ol start="3">
+<li><strong>Disuguaglianza e costo della vita</strong> [: il vincolo sociale che si riversa sulla policy]</li>
+</ol>
+<p>La distribuzione della ricchezza negli Stati Uniti è estremamente sbilanciata:</p>
+<p>Il debito studentesco [(1.600–1.700 miliardi)] e i costi sanitari [(17–18% del PIL)] contribuiscono a un clima di vulnerabilità</p>
+<p>Un tessuto sociale così polarizzato <strong>riduce il consenso per riforme fiscali e infrastrutturali</strong></p>
+<ol start="4">
+<li>La leadership americana su AI e cloud è indiscutibile ma <strong>la produzione fisica dei chip avanzati</strong> [- il cuore del potere digitale USA -] <strong>non è nelle mani degli Stati Uniti.</strong> TSMC produce la quasi totalità dei nodi avanzati</li>
+</ol></div>
+    
+  </section>
+  <section class="note" id="rame-litio-nickel">
+    <h2><a class="anchor" href="#rame-litio-nickel">RAME/LITIO/NICKEL</a></h2>
+    <div class="summary my-notes-main"><p>Il rame è poco attraente mediaticamente, ma è l’ossatura materiale della transizione. Senza rame non esistono reti elettriche, rinnovabili, data center o veicoli elettrici.</p>
+<p>La produzione globale è intorno a 22–23 milioni di tonnellate annue. Cile e Perù coprono circa un terzo dell’offerta, seguiti da RDC (Congo), Cina e USA. L’estrazione è concentrata, ma il vero collo di bottiglia è la raffinazione: oltre il 40% del rame raffinato è prodotto in Cina e più del 70% viene lavorato in Asia.</p>
+<p>Negli scenari compatibili con il net-zero la domanda di rame legata all’energia potrebbe più che raddoppiare entro il 2035.</p>
+<p>I grandi progetti minerari richiedono 10–15 anni e capex elevati, rendendo l’offerta lenta a reagire.</p>
+<p>Il litio [opera su volumi molto più piccoli (150–200 kt LCE/anno), ma con una dinamica di crescita estrema.] Gli scenari IEA indicano un aumento della domanda di 6–7 volte entro il 2035, trainato quasi interamente da batterie per veicoli elettrici e storage.</p>
+<p>L’estrazione è altamente concentrata: Australia, Cile, Cina e Argentina coprono quasi tutta l’offerta. Ma, come per il rame, il vero vincolo è la raffinazione: circa il 60–70% di carbonato e idrossido di litio viene raffinato in Cina.</p>
+<p>Il nickel è essenziale per batterie [NMC e acciaio inox]</p>
+<p>La produzione globale è intorno a 3,3–3,5 milioni di tonnellate annue, con Indonesia largamente dominante, seguita da Filippine, Russia [e pochi altri Paesi. Per i gradi “battery-grade”,] la combinazione Cina–Indonesia controlla fino al 70–80% della raffinazione.</p>
+<p>Rame, litio e nickel condividono tre caratteristiche:</p>
+<ol>
+<li>
+<p><strong>Domanda trainata da policy</strong>, non dal ciclo tradizionale: transizione energetica, EV, infrastrutture digitali e AI.</p>
+</li>
+<li>
+<p><strong>Offerta rigida</strong>: tempi lunghi, capitale elevato, vincoli ambientali e regolatori.</p>
+</li>
+<li>
+<p><strong>Concentrazione geopolitica</strong>: pochi Paesi controllano estrazione e raffinazione, rendendo il sistema vulnerabile a shock localizzati.</p>
+</li>
+</ol>
+<p>[Questo è il primo vincolo macro da accettare:] <strong>la transizione non sta sostituendo i fossili, sta aggiungendo capacità elettrica a un sistema energetico che continua a espandersi</strong>. È per questo che l’offerta elettrica - non il petrolio - diventa la variabile strategica dei prossimi dieci anni.</p>
+<p>Gli Stati Uniti presentano un mix unico di condizioni favorevoli:</p>
+<ul>
+<li>elettricità industriale relativamente economica [(70–110 USD/MWh);]</li>
+<li>gas domestico a basso costo e bassa volatilità [(Henry Hub);]</li>
+<li>incentivi fiscali su scala senza precedenti [(IRA, CHIPS);]</li>
+<li>forte crescita della domanda elettrica da AI, data center e reshoring.</li>
+</ul>
+<p>È una combinazione che <strong>sostiene i margini</strong> dei settori energy-intensive e attrae capex globali.</p>
+<p>L’Europa affronta la transizione da una posizione meno favorevole:</p>
+<ul>
+<li>elettricità industriale più costosa [(150–200+ USD/MWh dopo il 2021);]</li>
+<li>forte dipendenza dalle importazioni energetiche;</li>
+<li>rete elettrica con congestione elevata e tempi autorizzativi lunghi;</li>
+</ul>
+<p>La Cina combina tre elementi difficili da trovare insieme:</p>
+<ul>
+<li>costo dell’energia basso-medio grazie al carbone domestico e alla scala della generazione;</li>
+<li>espansione impressionante di solare ed eolico in volumi assoluti;</li>
+<li>investimenti massicci in reti UHV per integrare capacità rinnovabile in regioni remote.</li>
+</ul>
+<p>È una transizione sbilanciata: rapida nella capacità installata, lenta nella decarbonizzazione complessiva. Il vantaggio di costo è evidente; il rischio regolatorio e geopolitico lo è altrettanto.</p></div>
+    
+  </section>
+  <section class="note" id="exchange-rate-hedge">
+    <h2><a class="anchor" href="#exchange-rate-hedge">EXCHANGE RATE &amp; HEDGE</a></h2>
+    <div class="summary my-notes-main"><p>Il cambio non è un dettaglio statistico del rendimento, ma una componente strutturale del risultato finale di qualsiasi investimento denominato in valuta diversa dall’euro</p>
+<p>Comincia a risultare evidente che sono 3 le variabili che “muovono davvero” il dollaro…</p>
+<p>Il primo driver del ciclo del dollaro è la quantità di liquidità in dollari disponibile nel sistema.</p>
+<p>Nelle fasi in cui il bilancio si espande e la Fed acquista titoli, la liquidità in dollari diventa abbondante, il costo del finanziamento si riduce e l’appetito per il rischio aumenta: storicamente <strong>il broad dollar tende a indebolirsi</strong>.</p>
+<p>Quando invece la Fed interrompe gli acquisti, riduce gradualmente il bilancio o segnala una stretta delle condizioni finanziarie [(fine dei QE, avvio del QT),] la liquidità in dollari diventa più scarsa. In queste fasi <strong>il dollaro tende a rafforzarsi</strong> contro la maggior parte delle altre valute</p>
+<p>La liquidità non conta solo per la sua quantità, ma anche per il suo prezzo.</p>
+<p>Quando i tassi reali statunitensi salgono rispetto a quelli europei o globali, <strong>detenere dollari diventa più remunerativo</strong>: la valuta offre un rendimento reale superiore e attrae capitali.</p>
+<p>Il terzo driver è lo stress finanziario globale. Nelle grandi crisi degli ultimi decenni</p>
+<p><strong>Tabella 8.3.1 - MSCI World Net Total Return: USD vs EUR</strong></p>
+<table>
+<thead>
+<tr>
+<th>Periodo</th>
+<th>MSCI World Net TR USD</th>
+<th>MSCI World Net TR EUR</th>
+<th>Differenza (FX)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mag 2010 – dic 2013</td>
+<td>65,9%</td>
+<td>47,7%</td>
+<td>−18,2%</td>
+</tr>
+<tr>
+<td>gen 2015 – dic 2018</td>
+<td>21,3%</td>
+<td>19,7%</td>
+<td>−1,6%</td>
+</tr>
+<tr>
+<td>feb 2020 – ott 2022</td>
+<td>24,0%</td>
+<td>37,8%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>gen 2025 – dic 2025</td>
+<td>16,3%</td>
+<td>3,0%</td>
+<td>−13,3%</td>
+</tr>
+</tbody>
+</table>
+<p>Nel primo regime, post-crisi finanziaria (2010–2013), <strong>il dollaro più debole ha penalizzato l’investitore europeo</strong></p>
+<p>Nel ciclo Covid + tightening [(2020–2022), il comportamento è ancora più istruttivo.] Nella fase di panico iniziale lo shock azionario è stato globale, ma <strong>il dollaro forte ha attenuato il danno per l’investitore europeo</strong>; nelle fasi successive, con rally dei mercati [e oscillazioni del cambio, la differenza tra le due versioni dell’indice è diventata significativa.]</p>
+<p>[Qui] “il dollaro ha aiutato” <strong>proprio quando il portafoglio soffriva di più,</strong></p>
+<p>Il periodo recente (2025) mostra l’altra faccia della medaglia: in una fase di dollaro più debole rispetto ai massimi del 2022, <strong>parte del rendimento globale in USD viene compressa</strong> quando lo si traduce in euro. Il dollaro, in questo caso, “penalizza” [il risultato dell’investitore europeo]</p>
+<p>Sull’obbligazionario globale, il ruolo del cambio è ancora più delicato che sull’azionario. I rendimenti attesi dei bond investment grade sono spesso nell’ordine di pochi punti percentuali l’anno. Il cambio, invece, può muoversi del 10–15% in pochi trimestri; un singolo movimento sfavorevole dell’EUR/USD può quindi annullare diversi anni di carry</p>
+<p>Un ETF hedged neutralizza il cambio tramite <strong>contratti forward</strong> rinnovati periodicamente. Il rendimento finale riflette quindi, con buona approssimazione, la performance dell’asset sottostante [nella sua valuta economica originaria.]</p>
+<p>Questa operazione ha però due implicazioni strutturali:</p>
+<ol>
+<li>
+<p><strong>introduce un costo ricorrente</strong>, legato al differenziale dei tassi di interesse [(carry);]</p>
+</li>
+<li>
+<p><strong>elimina l’effetto valutario</strong>, che non è sempre una fonte di rischio e talvolta agisce come stabilizzatore del portafoglio.</p>
+</li>
+</ol>
+<p>[Storicamente,] per la copertura USD/EUR:</p>
+<ul>
+<li>il costo implicito sull’<strong>azionario</strong> è stato intorno allo <strong>0,2–0,3% annuo;</strong></li>
+</ul>
+<p>Questi costi esistono <strong>anche quando il cambio non si muove</strong>.</p>
+<p><strong>Tabella 8.4.1 - Azionario globale: performance hedged vs non hedged nei principali regimi macro</strong></p>
+<table>
+<thead>
+<tr>
+<th>Regime macro</th>
+<th>MSCI World Hedged EUR</th>
+<th>MSCI World Non Hedged EUR</th>
+<th>Differenziale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Post-crisi / QE (2011–2013)</td>
+<td><strong>37%</strong></td>
+<td>35%</td>
+<td>+2 pp</td>
+</tr>
+<tr>
+<td>Normalizzazione (2015–2018)</td>
+<td>16%</td>
+<td><strong>26%</strong></td>
+<td>−10 pp</td>
+</tr>
+<tr>
+<td>Stress + tightening (2020–2022)</td>
+<td>14%</td>
+<td><strong>27%</strong></td>
+<td>−13 pp</td>
+</tr>
+<tr>
+<td>Dollaro debole (2025)</td>
+<td><strong>16%</strong></td>
+<td>6%</td>
+<td>+10 pp</td>
+</tr>
+</tbody>
+</table>
+<p>[Letta in questo modo,] la tabella racconta una storia semplice. La copertura aiuta solo nei rari periodi di dollaro debole prolungato, mentre nei regimi di stress e restrizione monetaria - quelli che determinano i drawdown più pesanti - ha storicamente sottratto valore.</p>
+<p>[l’indice World coperto in euro ha accumulato circa 100 punti percentuali in meno rispetto alla versione non coperta,] prima ancora di includere i costi operativi degli ETF hedged.</p>
+<p><strong>il cambio non è il motore del rendimento azionario</strong> ed essendo ciclico e non direzionale, tende a compensarsi nel tempo.</p>
+<p>Nel caso di un investimento in un’unica soluzione (PIC), il cambio introduce un <strong>rischio di timing concentrato</strong>. L’intero capitale viene convertito in un solo momento e il livello di cambio di quel giorno diventa il riferimento implicito dell’investimento. Entrare in una fase di euro particolarmente forte o debole significa assumere, insieme al rischio azionario, anche un rischio valutario concentrato.</p>
+<p>Con un piano di accumulo (PAC) la dinamica cambia. Il rischio valutario <strong>non scompare</strong>, ma <strong>si trasforma</strong>. Ogni rata viene investita a un tasso di cambio diverso, in fasi macroeconomiche differenti.</p>
+<p>Questa distinzione aiuta a spiegare un’apparente contraddizione frequente: molti investitori sviluppano una forte avversione al rischio di cambio dopo un’esperienza negativa vissuta con un PIC effettuato in una finestra sfavorevole, e tendono poi a generalizzare quell’episodio come una regola universale. In realtà, ciò che ha inciso maggiormente non è stato il cambio in sé, ma <strong>la concentrazione temporale della scelta</strong>.</p>
+<p>Le implicazioni sono nette:</p>
+<ul>
+<li>Se investi sull’azionario con <strong>orizzonte lungo e PAC</strong>, l’esposizione valutaria è una variabile secondaria. Il cambio influenzerà il percorso, ma non il risultato finale.</li>
+<li>Se investi con <strong>PIC e orizzonte medio</strong>, il cambio diventa un rischio di timing rilevante, che può migliorare o peggiorare significativamente l’esperienza dell’investimento.</li>
+<li>Se cerchi <strong>stabilità psicologica</strong> più che ottimizzazione matematica, ridurre l’esposizione valutaria può avere senso, ma come scelta comportamentale, non come fonte di extra-rendimento.</li>
+</ul></div>
+    
+  </section>
+  </div>
+</article>
+  </main>
+  <footer class="footer container">
+    <p>Updated 2026-12-26</p>
+  </footer>
+  <script src="assets/app.js?v=37562b317e"></script>
+</body>
+</html>
